@@ -1,5 +1,5 @@
 os file
-assignmemt 1
-assignmemt 2 
-assignmemt 3
-assignmemt 4
+assignment 1
+assignment 2 
+assignment 3
+assignment 4
